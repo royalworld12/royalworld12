@@ -27,7 +27,6 @@
 
 ## 🌱 Currently Learning
 
-- Advanced React patterns
 - UI/UX design principles
 - AI integration in frontend
 
