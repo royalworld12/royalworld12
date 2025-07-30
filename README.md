@@ -36,8 +36,7 @@
 ## 📫 Contact Me
 
 - Email: [royalworld12@gmail.com](mailto:royalworld12@gmail.com)
-- [LinkedIn](https://www.linkedin.com/in/imran-shaikh-
-58b51986)
+- [LinkedIn](https://www.linkedin.com/in/imran-shaikh-58b51986)
 
 ---
 
