@@ -1,13 +1,13 @@
 # 👋 Hi, I'm Imran Shaikh
 
-🌟 **Frontend Developer | 8+ Years Experience | AI Enthusiast**
+🌟 **Senior Frontend Developer | 9+ Years Experience | AI Enthusiast**
 
 ---
 
 ## 🚀 About Me
 
 - 💻 Passionate frontend developer with 8 years of hands-on experience
-- 🛠️ Skilled in **React**, **Angular**, and **Node.js**
+- 🛠️ Skilled in **React**, **Angular**, **NextJs** and **Node.js**
 - 🤖 Currently researching **AI for frontend** to build smarter interfaces
 - 🎨 Focused on improving UI/UX and design skills
 - 📚 Always exploring new technologies and best practices
